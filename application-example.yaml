@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: football
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/football
+    username: your_username
+    password: your_password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  docker:
+    compose:
+      enabled: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+jwt:
+  secret: your-secret-key-min-32-characters-long
+  expiration: 86400000
